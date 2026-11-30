@@ -7,6 +7,16 @@ version.
 
 ## [Unreleased]
 
+## [0.15.6] - 2026-11-30
+
+### Security
+- RUSTSEC-2026-0620: curve25519-dalek 1.1.0–5.0.0 could compute scalar multiplications on
+  attacker-chosen points incorrectly in its AVX-512 backend. That backend is used only when it
+  is selected with `--cfg curve25519_dalek_backend="avx512"` or built for AVX-512 targets
+  (for example `-C target-cpu=native` on such a CPU); the default builds are not affected.
+  rustls-pure now requires curve25519-dalek 5.1 or later, so an application's lockfile moves
+  past the affected versions. rustls-pure's code is unchanged.
+
 ## [0.15.5] - 2026-11-18
 
 The first release from its own repository, so crates.io links here. The library's code is
