@@ -208,3 +208,6 @@ Report vulnerabilities privately, as [SECURITY.md](SECURITY.md) describes.
 MIT licensed. Forged in kamiforge: developed inside [Furnace](https://github.com/Gilfeather/furnace),
 the pure-Rust inference server, until 0.15.4, and in this repository since. furnace-server
 serves HTTPS and gRPC with it.
+
+Releases and development notes are posted by the author on X, in Japanese:
+[@V4UN7](https://x.com/V4UN7).
